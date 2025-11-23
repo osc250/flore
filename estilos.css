@@ -1,0 +1,133 @@
+/* ============================
+       ESTILOS GENERALES
+============================ */
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #ff7ac4, #b268ff, #ff4d6d);
+    font-family: "Poppins", sans-serif;
+    transition: background-color 0.5s ease-in-out;
+}
+
+.container {
+    text-align: center;
+    background: #ffffffcc; /* Fondo translúcido */
+    padding: 30px;
+    width: 1000px;
+    border-radius: 25px;
+    box-shadow: 0 0 25px rgba(255, 0, 180, 0.4);
+    backdrop-filter: blur(6px);
+}
+
+/* GIFs */
+.container img {
+    width: auto;
+    max-width: 350px;
+    height: auto;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(255, 0, 200, 0.6);
+}
+
+/* ============================
+          BOTONES
+============================ */
+button {
+    padding: 12px 28px;
+    font-size: 18px;
+    margin: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+/* BOTÓN SÍ */
+#siBtn {
+    background: #ff4d6d;
+    color: white;
+    border: 2px solid #ffb3c7;
+    box-shadow: 0 0 12px #ffaad6;
+}
+
+#siBtn:hover {
+    background-color: #ff1e4d;
+    transform: scale(1.1);
+}
+
+/* BOTÓN NO */
+#noBtn {
+    background: #6c757d;
+    color: white;
+    border: 2px solid #d9d9d9;
+    box-shadow: 0 0 12px #cfcfcf;
+}
+
+#noBtn:hover {
+    background-color: #495057;
+    transform: scale(1.1);
+}
+
+/* ============================
+       MENSAJE FINAL
+============================ */
+#messageContainer {
+    font-size: 30px;
+    color: #ff004c;
+    font-family: "Poppins", sans-serif;
+    text-shadow: 1px 1px 6px rgba(0,0,0,0.4);
+    animation: pulse 0.5s infinite alternate;
+    margin-top: 10px;
+}
+
+@keyframes pulse {
+    from { transform: scale(1); }
+    to { transform: scale(1.3); }
+}
+
+/* ============================
+   TEXTO TIPO MÁQUINA DE ESCRIBIR
+============================ */
+#question {
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #ff4d6d;
+    animation: typing 4s steps(40) forwards, blink 0.7s infinite step-end alternate;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink {
+    from { border-color: transparent; }
+    to { border-color: #ff4d6d; }
+}
+
+/* ============================
+        CORAZONES FLOTANTES
+============================ */
+.heart {
+    position: fixed;
+    bottom: -10px;
+    color: #ff4d6d;
+    font-size: 20px;
+    animation: floatUp 4s linear infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-100vh); opacity: 0; }
+}
+
+/* ============================
+       FONDO VERDE (SÍ)
+============================ */
+.bg-green {
+    background-color: #d9ffd9 !important;
+}
